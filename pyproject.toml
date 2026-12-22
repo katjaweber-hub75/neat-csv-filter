@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "neat-csv-filter"
+version = "0.6.6"
+description = "Lightweight Python CLI utility (5d1b08) for csv filter with clean stdout formatting."
+authors = [{ name = "katjaweber-hub75" }]
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+csv-filter = "csv_filter.cli:main"
