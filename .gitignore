@@ -1,0 +1,13 @@
+# katjaweber-hub75 local ignores (5d1b08)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.coverage
+.ruff_cache/
+.mypy_cache/
+*.log
